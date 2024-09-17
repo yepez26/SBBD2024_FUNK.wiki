@@ -3,4 +3,8 @@ Engenharia de Prompt e BERTopic" apresentado na trilha principal da 39º ediçã
 
 top 100 músicas separadas por trecho: [top100_music_verses.xlsx](https://github.com/user-attachments/files/17031547/top100_music_verses.xlsx)
 
+
+18 músicas usadas para gerar os tópicos: [funk_lyrics.xlsx](https://github.com/user-attachments/files/17033833/funk_lyrics.xlsx)
+
+
 detalhes sobre tópicos: [info_topics.xlsx](https://github.com/user-attachments/files/17033779/info_topics.xlsx)
